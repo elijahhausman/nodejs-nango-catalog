@@ -1,0 +1,30 @@
+{
+  "notion": {
+    "name": "Notion",
+    "description": "Import your knowledge bases and internal systems",
+    "limit": 3,
+    "scopes": [
+      "Notion.All"
+    ],
+    "hash": "b055b56d2ccb4b007a55b4fe97997067293474816d99cf5e459c4fdcdc2cefe3",
+    "items": {
+      "syncs": [
+        "messages"
+      ]
+    }
+  },
+  "outlook": {
+    "name": "Outlook",
+    "description": "Ground Lumen with your emails and communication style",
+    "limit": 3,
+    "scopes": [
+      "Outlook.Mail"
+    ],
+    "hash": "0c4f7603f7092afe43ee15f60ade2fd85289c4d1a6e228ebb7cd137a579c4b14",
+    "items": {
+      "syncs": [
+        "messages"
+      ]
+    }
+  }
+}

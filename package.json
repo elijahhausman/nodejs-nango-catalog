@@ -1,0 +1,17 @@
+{
+  "name": "node-js",
+  "type": "module",
+  "scripts": {
+    "type": "tsc --noEmit",
+    "build": "tsc --noEmit && node src/lumen/build/index.ts",
+    "deploy": "tsc --noEmit && node src/lumen/build/deploy.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
